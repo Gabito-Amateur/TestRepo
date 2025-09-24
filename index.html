@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Gabriel Suarez</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav class="container">
+      <a href="#" class="logo">Portafolio</a>
+      <button class="hamburger" id="hamburger">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Acerca de mí</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO -->
+    <section id="hero">
+      <h1>Hola, soy <span>Gabriel Suarez</span></h1>
+      <h2>Ingeniero Electrónico</h2>
+      <p>
+        Transformo ideas en experiencias digitales intuitivas y atractivas. 
+        Con pasión por la usabilidad y la estética, creo soluciones centradas en el usuario.
+      </p>
+      <a href="#projects" class="button">Ver proyectos</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>Sobre mí</h2>
+      <div class="profile">
+        <img src="profile.jpg" alt="Foto de Gabriel Suarez">
+        <div>
+          <h3>Gabriel Suarez</h3>
+          <p><strong>Estudiante de Ingeniería Electrónica</strong> - Tercer semestre</p>
+        </div>
+      </div>
+      <p>
+        Soy estudiante de la Universidad del Valle, con experiencia en creación de páginas web, lenguajes de programación de alto nivel y desarrollo de aplicaciones móviles. Me centro en crear herramientas para optimizar la vida diaria. 
+        He trabajado en proyectos personales como apps móviles de gestión de libros online y bases de datos en la nube.  
+        Además, soy amante de los capybaras 🦫.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Habilidades</h2>
+      <ul class="skills-list">
+        <li class="skill">
+          <p>UI Design</p>
+          <div class="progress-bar"><span data-progress="90"></span></div>
+        </li>
+        <li class="skill">
+          <p>UX Design</p>
+          <div class="progress-bar"><span data-progress="85"></span></div>
+        </li>
+        <li class="skill">
+          <p>Investigación de usuarios</p>
+          <div class="progress-bar"><span data-progress="80"></span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Proyectos</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img src="ecommerce.jpg" alt="E-commerce Application">
+          <h3>E-commerce Application</h3>
+          <p>Aplicación móvil para tienda de ropa online, centrada en una experiencia de compra fluida.</p>
+        </article>
+        <article class="card">
+          <img src="online-learning.jpg" alt="Plataforma de aprendizaje online">
+          <h3>Online Learning Platform</h3>
+          <p>Plataforma web de cursos online, con énfasis en facilidad de uso y accesibilidad.</p>
+        </article>
+        <article class="card">
+          <img src="health-app.jpg" alt="App de salud y bienestar">
+          <h3>Health & Wellness App</h3>
+          <p>Aplicación móvil de salud y bienestar, con interfaz intuitiva y motivadora.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contacto</h2>
+      <form id="contact-form">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/gabriel-suarez-3bb4851a5/">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="https://www.youtube.com/@gabrielsuarezmsa8628">YouTube</a>
+    </div>
+    <p>© 2025 Gabriel Suarez. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
